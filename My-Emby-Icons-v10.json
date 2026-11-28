@@ -32,6 +32,14 @@
         {
             "name": "Omega 动态",
             "url": "https://raw.githubusercontent.com/ldyldy116/emby-/main/Omega-v29.gif"
+        },
+        {
+            "name": "天南动态 v1",
+            "url": "https://raw.githubusercontent.com/ldyldy116/emby-/main/Tiannan-v1.gif"
+        },
+        {
+            "name": "天南动态 v2",
+            "url": "https://raw.githubusercontent.com/ldyldy116/emby-/main/Tiannan-v2.gif"
         }
     ],
     "name": "我的 Emby 图标库"
