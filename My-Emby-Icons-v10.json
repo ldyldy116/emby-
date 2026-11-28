@@ -40,6 +40,14 @@
         {
             "name": "天南动态 v2",
             "url": "https://raw.githubusercontent.com/ldyldy116/emby-/main/Tiannan-v2.gif"
+        },
+        {
+            "name": "吹大牛自制动态",
+            "url": "https://raw.githubusercontent.com/ldyldy116/emby-/main/Chuidaniu-zizhi-animated-v1.gif"
+        },
+        {
+            "name": "吹大牛自制静态",
+            "url": "https://raw.githubusercontent.com/ldyldy116/emby-/main/Chuidaniu-zizhi-transparent-1024.png"
         }
     ],
     "name": "我的 Emby 图标库"
